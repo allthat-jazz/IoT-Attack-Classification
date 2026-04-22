@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/59c29d2be47649ce8daf87a50bb3f02c/artifacts
+end_time: 1776833040660
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: 59c29d2be47649ce8daf87a50bb3f02c
+run_name: binary_rf_smote_tomek_sub200k
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776833040642
+status: 3
+tags: []
+user_id: root

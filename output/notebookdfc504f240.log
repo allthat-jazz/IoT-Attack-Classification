@@ -1,0 +1,21 @@
+[{"stream_name":"stderr","time":5.386430708,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5.386511983,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6.002457379,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6.002499166,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7.616854903,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":10.151441729,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":10.151680528,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.152843228,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.153868278,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.15519466,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.155511018,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.156161981,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.157020091,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.158274233,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.159089374,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.159911556,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.160685299,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.161209881,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.16231216,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":10.16312639,"data":"[NbConvertApp] Writing 418004 bytes to __results__.html\n"}
+]

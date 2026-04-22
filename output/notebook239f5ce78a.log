@@ -1,0 +1,218 @@
+[{"stream_name":"stderr","time":9.490975861,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.491064888,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.491073342,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.49107841,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.332787945,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.332837545,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.332844708,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.33284862,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.505665014,"data":"Benign Traffic.csv: 32,620 rows\n"}
+,{"stream_name":"stdout","time":16.505734018,"data":"DDoS ICMP Flood.csv: 2,552 rows\n"}
+,{"stream_name":"stdout","time":16.505741148,"data":"DDoS UDP Flood.csv: 2,576 rows\n"}
+,{"stream_name":"stdout","time":16.505747078,"data":"DoS ICMP Flood.csv: 2,107 rows\n"}
+,{"stream_name":"stdout","time":40.446947469,"data":"DoS TCP Flood.csv: 2,106,916 rows\n"}
+,{"stream_name":"stdout","time":40.447027966,"data":"DoS UDP Flood.csv: 3,115 rows\n"}
+,{"stream_name":"stdout","time":40.447039153,"data":"MITM ARP Spoofing.csv: 1,053 rows\n"}
+,{"stream_name":"stdout","time":44.766857054,"data":"MQTT DDoS Publish Flood.csv: 413,913 rows\n"}
+,{"stream_name":"stdout","time":47.568286919,"data":"MQTT DoS Connect Flood.csv: 238,031 rows\n"}
+,{"stream_name":"stdout","time":47.568400225,"data":"MQTT DoS Publish Flood.csv: 953 rows\n"}
+,{"stream_name":"stdout","time":47.568409155,"data":"MQTT Malformed.csv: 2,246 rows\n"}
+,{"stream_name":"stdout","time":48.354626372,"data":"Recon OS Scan.csv: 85,317 rows\n"}
+,{"stream_name":"stdout","time":48.354675857,"data":"Recon Ping Sweep.csv: 71 rows\n"}
+,{"stream_name":"stdout","time":52.670852062,"data":"Recon Port Scan.csv: 485,522 rows\n"}
+,{"stream_name":"stdout","time":52.670909674,"data":"Recon Vulnerability Scan.csv: 8,321 rows\n"}
+,{"stream_name":"stdout","time":53.25034566,"data":"\n"}
+,{"stream_name":"stdout","time":53.250397274,"data":"Total: 3,385,313 rows, 85 columns\n"}
+,{"stream_name":"stdout","time":53.353103488,"data":"\u003cclass 'pandas.core.frame.DataFrame'\u003e\n"}
+,{"stream_name":"stdout","time":53.353151296,"data":"RangeIndex: 3385313 entries, 0 to 3385312\n"}
+,{"stream_name":"stdout","time":53.353159429,"data":"Data columns (total 85 columns):\n"}
+,{"stream_name":"stdout","time":53.353165482,"data":" #   Column                      Dtype  \n"}
+,{"stream_name":"stdout","time":53.353171083,"data":"---  ------                      -----  \n"}
+,{"stream_name":"stdout","time":53.353177033,"data":" 0   Flow ID                     object \n"}
+,{"stream_name":"stdout","time":53.353182511,"data":" 1   Src IP                      object \n"}
+,{"stream_name":"stdout","time":53.353187911,"data":" 2   Src Port                    int64  \n"}
+,{"stream_name":"stdout","time":53.353192854,"data":" 3   Dst IP                      object \n"}
+,{"stream_name":"stdout","time":53.353198252,"data":" 4   Dst Port                    int64  \n"}
+,{"stream_name":"stdout","time":53.353203322,"data":" 5   Protocol                    int64  \n"}
+,{"stream_name":"stdout","time":53.353228507,"data":" 6   Timestamp                   object \n"}
+,{"stream_name":"stdout","time":53.353233185,"data":" 7   Flow Duration               int64  \n"}
+,{"stream_name":"stdout","time":53.353237534,"data":" 8   Total Fwd Packet            int64  \n"}
+,{"stream_name":"stdout","time":53.353241856,"data":" 9   Total Bwd packets           int64  \n"}
+,{"stream_name":"stdout","time":53.35324613,"data":" 10  Total Length of Fwd Packet  float64\n"}
+,{"stream_name":"stdout","time":53.353250187,"data":" 11  Total Length of Bwd Packet  float64\n"}
+,{"stream_name":"stdout","time":53.353254814,"data":" 12  Fwd Packet Length Max       float64\n"}
+,{"stream_name":"stdout","time":53.353260056,"data":" 13  Fwd Packet Length Min       float64\n"}
+,{"stream_name":"stdout","time":53.35326485,"data":" 14  Fwd Packet Length Mean      float64\n"}
+,{"stream_name":"stdout","time":53.353269617,"data":" 15  Fwd Packet Length Std       float64\n"}
+,{"stream_name":"stdout","time":53.353274667,"data":" 16  Bwd Packet Length Max       float64\n"}
+,{"stream_name":"stdout","time":53.35327944,"data":" 17  Bwd Packet Length Min       float64\n"}
+,{"stream_name":"stdout","time":53.353284056,"data":" 18  Bwd Packet Length Mean      float64\n"}
+,{"stream_name":"stdout","time":53.35328832,"data":" 19  Bwd Packet Length Std       float64\n"}
+,{"stream_name":"stdout","time":53.353292547,"data":" 20  Flow Bytes/s                float64\n"}
+,{"stream_name":"stdout","time":53.353297125,"data":" 21  Flow Packets/s              float64\n"}
+,{"stream_name":"stdout","time":53.353314277,"data":" 22  Flow IAT Mean               float64\n"}
+,{"stream_name":"stdout","time":53.353319181,"data":" 23  Flow IAT Std                float64\n"}
+,{"stream_name":"stdout","time":53.353324168,"data":" 24  Flow IAT Max                float64\n"}
+,{"stream_name":"stdout","time":53.353328882,"data":" 25  Flow IAT Min                float64\n"}
+,{"stream_name":"stdout","time":53.353333688,"data":" 26  Fwd IAT Total               float64\n"}
+,{"stream_name":"stdout","time":53.353338724,"data":" 27  Fwd IAT Mean                float64\n"}
+,{"stream_name":"stdout","time":53.353343602,"data":" 28  Fwd IAT Std                 float64\n"}
+,{"stream_name":"stdout","time":53.353348498,"data":" 29  Fwd IAT Max                 float64\n"}
+,{"stream_name":"stdout","time":53.353353348,"data":" 30  Fwd IAT Min                 float64\n"}
+,{"stream_name":"stdout","time":53.353357845,"data":" 31  Bwd IAT Total               float64\n"}
+,{"stream_name":"stdout","time":53.35336266,"data":" 32  Bwd IAT Mean                float64\n"}
+,{"stream_name":"stdout","time":53.353367358,"data":" 33  Bwd IAT Std                 float64\n"}
+,{"stream_name":"stdout","time":53.353372481,"data":" 34  Bwd IAT Max                 float64\n"}
+,{"stream_name":"stdout","time":53.353377385,"data":" 35  Bwd IAT Min                 float64\n"}
+,{"stream_name":"stdout","time":53.353382032,"data":" 36  Fwd PSH Flags               int64  \n"}
+,{"stream_name":"stdout","time":53.353386961,"data":" 37  Bwd PSH Flags               int64  \n"}
+,{"stream_name":"stdout","time":53.353391683,"data":" 38  Fwd URG Flags               int64  \n"}
+,{"stream_name":"stdout","time":53.353396576,"data":" 39  Bwd URG Flags               int64  \n"}
+,{"stream_name":"stdout","time":53.353401458,"data":" 40  Fwd Header Length           int64  \n"}
+,{"stream_name":"stdout","time":53.353406267,"data":" 41  Bwd Header Length           int64  \n"}
+,{"stream_name":"stdout","time":53.353410901,"data":" 42  Fwd Packets/s               float64\n"}
+,{"stream_name":"stdout","time":53.353420585,"data":" 43  Bwd Packets/s               float64\n"}
+,{"stream_name":"stdout","time":53.353425613,"data":" 44  Packet Length Min           float64\n"}
+,{"stream_name":"stdout","time":53.353431664,"data":" 45  Packet Length Max           float64\n"}
+,{"stream_name":"stdout","time":53.35343656,"data":" 46  Packet Length Mean          float64\n"}
+,{"stream_name":"stdout","time":53.35344132,"data":" 47  Packet Length Std           float64\n"}
+,{"stream_name":"stdout","time":53.353446456,"data":" 48  Packet Length Variance      float64\n"}
+,{"stream_name":"stdout","time":53.353451293,"data":" 49  FIN Flag Count              int64  \n"}
+,{"stream_name":"stdout","time":53.353456046,"data":" 50  SYN Flag Count              int64  \n"}
+,{"stream_name":"stdout","time":53.353460814,"data":" 51  RST Flag Count              int64  \n"}
+,{"stream_name":"stdout","time":53.353465438,"data":" 52  PSH Flag Count              int64  \n"}
+,{"stream_name":"stdout","time":53.353469983,"data":" 53  ACK Flag Count              int64  \n"}
+,{"stream_name":"stdout","time":53.35347502,"data":" 54  URG Flag Count              int64  \n"}
+,{"stream_name":"stdout","time":53.35347991,"data":" 55  CWR Flag Count              int64  \n"}
+,{"stream_name":"stdout","time":53.353484972,"data":" 56  ECE Flag Count              int64  \n"}
+,{"stream_name":"stdout","time":53.353489783,"data":" 57  Down/Up Ratio               float64\n"}
+,{"stream_name":"stdout","time":53.353494321,"data":" 58  Average Packet Size         float64\n"}
+,{"stream_name":"stdout","time":53.353499231,"data":" 59  Fwd Segment Size Avg        float64\n"}
+,{"stream_name":"stdout","time":53.35350418,"data":" 60  Bwd Segment Size Avg        float64\n"}
+,{"stream_name":"stdout","time":53.353509107,"data":" 61  Fwd Bytes/Bulk Avg          int64  \n"}
+,{"stream_name":"stdout","time":53.353514033,"data":" 62  Fwd Packet/Bulk Avg         int64  \n"}
+,{"stream_name":"stdout","time":53.353518718,"data":" 63  Fwd Bulk Rate Avg           int64  \n"}
+,{"stream_name":"stdout","time":53.353523484,"data":" 64  Bwd Bytes/Bulk Avg          int64  \n"}
+,{"stream_name":"stdout","time":53.353528096,"data":" 65  Bwd Packet/Bulk Avg         int64  \n"}
+,{"stream_name":"stdout","time":53.353533027,"data":" 66  Bwd Bulk Rate Avg           int64  \n"}
+,{"stream_name":"stdout","time":53.353537983,"data":" 67  Subflow Fwd Packets         int64  \n"}
+,{"stream_name":"stdout","time":53.35354285,"data":" 68  Subflow Fwd Bytes           int64  \n"}
+,{"stream_name":"stdout","time":53.353547952,"data":" 69  Subflow Bwd Packets         int64  \n"}
+,{"stream_name":"stdout","time":53.353552512,"data":" 70  Subflow Bwd Bytes           int64  \n"}
+,{"stream_name":"stdout","time":53.353556892,"data":" 71  FWD Init Win Bytes          int64  \n"}
+,{"stream_name":"stdout","time":53.353561301,"data":" 72  Bwd Init Win Bytes          int64  \n"}
+,{"stream_name":"stdout","time":53.353566094,"data":" 73  Fwd Act Data Pkts           int64  \n"}
+,{"stream_name":"stdout","time":53.353570748,"data":" 74  Fwd Seg Size Min            int64  \n"}
+,{"stream_name":"stdout","time":53.353575115,"data":" 75  Active Mean                 float64\n"}
+,{"stream_name":"stdout","time":53.353580048,"data":" 76  Active Std                  float64\n"}
+,{"stream_name":"stdout","time":53.35358508,"data":" 77  Active Max                  float64\n"}
+,{"stream_name":"stdout","time":53.353590075,"data":" 78  Active Min                  float64\n"}
+,{"stream_name":"stdout","time":53.353595108,"data":" 79  Idle Mean                   float64\n"}
+,{"stream_name":"stdout","time":53.353603858,"data":" 80  Idle Std                    float64\n"}
+,{"stream_name":"stdout","time":53.35360861,"data":" 81  Idle Max                    float64\n"}
+,{"stream_name":"stdout","time":53.353613523,"data":" 82  Idle Min                    float64\n"}
+,{"stream_name":"stdout","time":53.35361827,"data":" 83  Attack Name                 object \n"}
+,{"stream_name":"stdout","time":53.353623107,"data":" 84  Label                       int64  \n"}
+,{"stream_name":"stdout","time":53.353628072,"data":"dtypes: float64(45), int64(35), object(5)\n"}
+,{"stream_name":"stdout","time":53.353632865,"data":"memory usage: 2.1+ GB\n"}
+,{"stream_name":"stdout","time":53.634028228,"data":"Attack Name\n"}
+,{"stream_name":"stdout","time":53.634074268,"data":"DoS TCP Flood               2106916\n"}
+,{"stream_name":"stdout","time":53.634079481,"data":"Recon Port Scan              485522\n"}
+,{"stream_name":"stdout","time":53.634082771,"data":"MQTT DDoS Publish Flood      413913\n"}
+,{"stream_name":"stdout","time":53.634086031,"data":"MQTT DoS Connect Flood       238031\n"}
+,{"stream_name":"stdout","time":53.634089111,"data":"Recon OS Scan                 85317\n"}
+,{"stream_name":"stdout","time":53.634092091,"data":"Benign Traffic                32620\n"}
+,{"stream_name":"stdout","time":53.634095194,"data":"Recon Vulnerability Scan       8321\n"}
+,{"stream_name":"stdout","time":53.634098877,"data":"DoS UDP Flood                  3115\n"}
+,{"stream_name":"stdout","time":53.634103331,"data":"DDoS UDP Flood                 2576\n"}
+,{"stream_name":"stdout","time":53.634107829,"data":"DDoS ICMP Flood                2552\n"}
+,{"stream_name":"stdout","time":53.634112196,"data":"MQTT Malformed                 2246\n"}
+,{"stream_name":"stdout","time":53.634116784,"data":"DoS ICMP Flood                 2107\n"}
+,{"stream_name":"stdout","time":53.634121221,"data":"MITM ARP Spoofing              1053\n"}
+,{"stream_name":"stdout","time":53.634125116999996,"data":"MQTT DoS Publish Flood          953\n"}
+,{"stream_name":"stdout","time":53.634129558,"data":"Recon Ping Sweep                 71\n"}
+,{"stream_name":"stdout","time":53.634134164,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":54.540654519,"data":"Binary label distribution:\n"}
+,{"stream_name":"stdout","time":54.540695241,"data":"Label\n"}
+,{"stream_name":"stdout","time":54.540701105,"data":"1    3352693\n"}
+,{"stream_name":"stdout","time":54.540705643,"data":"0      32620\n"}
+,{"stream_name":"stdout","time":54.540710486,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":54.540714998,"data":"\n"}
+,{"stream_name":"stdout","time":54.540719658,"data":"Label\n"}
+,{"stream_name":"stdout","time":54.540723791,"data":"1    0.9904\n"}
+,{"stream_name":"stdout","time":54.540728016,"data":"0    0.0096\n"}
+,{"stream_name":"stdout","time":54.540732319,"data":"Name: proportion, dtype: float64\n"}
+,{"stream_name":"stdout","time":57.344812714,"data":"Total Inf values: 0\n"}
+,{"stream_name":"stdout","time":57.344854314,"data":"Total NaN values: 0\n"}
+,{"stream_name":"stdout","time":97.333636804,"data":"New columns shape: (3385313, 100)\n"}
+,{"stream_name":"stdout","time":97.333695174,"data":"\n"}
+,{"stream_name":"stdout","time":97.333703176,"data":"Attack groups:\n"}
+,{"stream_name":"stdout","time":97.333709911,"data":"attack_group\n"}
+,{"stream_name":"stdout","time":97.333715719,"data":"DoS       2112138\n"}
+,{"stream_name":"stdout","time":97.333721214,"data":"MQTT       655143\n"}
+,{"stream_name":"stdout","time":97.333744578,"data":"Recon      579231\n"}
+,{"stream_name":"stdout","time":97.333749356,"data":"Benign      32620\n"}
+,{"stream_name":"stdout","time":97.333754238,"data":"DDoS         5128\n"}
+,{"stream_name":"stdout","time":97.333758506,"data":"MITM         1053\n"}
+,{"stream_name":"stdout","time":97.333763246,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":109.427316052,"data":"Dropped 9 near-constant columns: ['Protocol', 'Bwd PSH Flags', 'Bwd URG Flags', 'Fwd Bytes/Bulk Avg', 'Fwd Packet/Bulk Avg', 'Fwd Bulk Rate Avg', 'is_tcp', 'is_udp', 'is_icmp']\n"}
+,{"stream_name":"stdout","time":109.427377546,"data":"After cleaning: (3385313, 87)\n"}
+,{"stream_name":"stdout","time":290.562761331,"data":"Dropping 21 highly correlated columns (threshold=0.95)\n"}
+,{"stream_name":"stdout","time":290.971545153,"data":"After dropping correlated: (3385313, 66)\n"}
+,{"stream_name":"stdout","time":298.181386051,"data":"After winsorization: (3385313, 66)\n"}
+,{"stream_name":"stdout","time":298.774655969,"data":" 0: Benign Traffic\n"}
+,{"stream_name":"stdout","time":298.774712878,"data":" 1: DDoS ICMP Flood\n"}
+,{"stream_name":"stdout","time":298.774745885,"data":" 2: DDoS UDP Flood\n"}
+,{"stream_name":"stdout","time":298.774753948,"data":" 3: DoS ICMP Flood\n"}
+,{"stream_name":"stdout","time":298.774759876,"data":" 4: DoS TCP Flood\n"}
+,{"stream_name":"stdout","time":298.77476548,"data":" 5: DoS UDP Flood\n"}
+,{"stream_name":"stdout","time":298.774770945,"data":" 6: MITM ARP Spoofing\n"}
+,{"stream_name":"stdout","time":298.774776428,"data":" 7: MQTT DDoS Publish Flood\n"}
+,{"stream_name":"stdout","time":298.774782155,"data":" 8: MQTT DoS Connect Flood\n"}
+,{"stream_name":"stdout","time":298.774788426,"data":" 9: MQTT DoS Publish Flood\n"}
+,{"stream_name":"stdout","time":298.774798021,"data":"10: MQTT Malformed\n"}
+,{"stream_name":"stdout","time":298.774804408,"data":"11: Recon OS Scan\n"}
+,{"stream_name":"stdout","time":298.774810206,"data":"12: Recon Ping Sweep\n"}
+,{"stream_name":"stdout","time":298.774816325,"data":"13: Recon Port Scan\n"}
+,{"stream_name":"stdout","time":298.774822561,"data":"14: Recon Vulnerability Scan\n"}
+,{"stream_name":"stdout","time":306.461823514,"data":"Train: 2,708,250\n"}
+,{"stream_name":"stdout","time":306.461883801,"data":"Test:  677,063\n"}
+,{"stream_name":"stdout","time":306.46189197,"data":"\n"}
+,{"stream_name":"stdout","time":306.461898463,"data":"Class distribution preserved:\n"}
+,{"stream_name":"stdout","time":306.461911091,"data":"                           train    test\n"}
+,{"stream_name":"stdout","time":306.461917761,"data":"Attack Name                             \n"}
+,{"stream_name":"stdout","time":306.461923638,"data":"DoS TCP Flood             0.6224  0.6224\n"}
+,{"stream_name":"stdout","time":306.46192948,"data":"Recon Port Scan           0.1434  0.1434\n"}
+,{"stream_name":"stdout","time":306.461934914,"data":"MQTT DDoS Publish Flood   0.1223  0.1223\n"}
+,{"stream_name":"stdout","time":306.461940724,"data":"MQTT DoS Connect Flood    0.0703  0.0703\n"}
+,{"stream_name":"stdout","time":306.461946951,"data":"Recon OS Scan             0.0252  0.0252\n"}
+,{"stream_name":"stdout","time":306.461954743,"data":"Benign Traffic            0.0096  0.0096\n"}
+,{"stream_name":"stdout","time":306.461966589,"data":"Recon Vulnerability Scan  0.0025  0.0025\n"}
+,{"stream_name":"stdout","time":306.461972143,"data":"DoS UDP Flood             0.0009  0.0009\n"}
+,{"stream_name":"stdout","time":306.461978093,"data":"DDoS UDP Flood            0.0008  0.0008\n"}
+,{"stream_name":"stdout","time":306.462006487,"data":"DDoS ICMP Flood           0.0008  0.0008\n"}
+,{"stream_name":"stdout","time":306.462030551,"data":"MQTT Malformed            0.0007  0.0007\n"}
+,{"stream_name":"stdout","time":306.462035511,"data":"DoS ICMP Flood            0.0006  0.0006\n"}
+,{"stream_name":"stdout","time":306.462039763,"data":"MITM ARP Spoofing         0.0003  0.0003\n"}
+,{"stream_name":"stdout","time":306.462044181,"data":"MQTT DoS Publish Flood    0.0003  0.0003\n"}
+,{"stream_name":"stdout","time":306.462048461,"data":"Recon Ping Sweep          0.0000  0.0000\n"}
+,{"stream_name":"stdout","time":316.618254548,"data":"Saved:\n"}
+,{"stream_name":"stdout","time":316.618303813,"data":"train.parquet: 238.0 MB\n"}
+,{"stream_name":"stdout","time":316.618312833,"data":"test.parquet:  60.4 MB\n"}
+,{"stream_name":"stdout","time":316.618319195,"data":"feature_names.json: 63 features\n"}
+,{"stream_name":"stdout","time":316.618325339,"data":"label_encoder.pkl: 15 classes\n"}
+,{"stream_name":"stderr","time":320.599137615,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":320.59919315,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":320.816073465,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":320.816116355,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":321.630696005,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":322.088685078,"data":"[NbConvertApp] Writing 924525 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":325.25545937,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":326.440830124,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":326.440872364,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":326.441082996,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":326.441375305,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":326.441724078,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":326.441911507,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":326.442296386,"data":"[NbConvertApp] Writing 350993 bytes to __results__.html\n"}
+]

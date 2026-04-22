@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/bfca6a778d14459e800d003592444b4b/artifacts
+end_time: 1776853436119
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: bfca6a778d14459e800d003592444b4b
+run_name: mc_rf_optuna
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776853436098
+status: 3
+tags: []
+user_id: root

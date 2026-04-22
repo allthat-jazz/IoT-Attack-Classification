@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/bb42cfbade434fc0ac3ba57d5bb7cfe3/artifacts
+end_time: 1776828252529
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: bb42cfbade434fc0ac3ba57d5bb7cfe3
+run_name: binary_cat_undersample_sub200k
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776828252514
+status: 3
+tags: []
+user_id: root

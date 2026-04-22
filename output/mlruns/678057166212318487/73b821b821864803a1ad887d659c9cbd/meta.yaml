@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/73b821b821864803a1ad887d659c9cbd/artifacts
+end_time: 1776859005058
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: 73b821b821864803a1ad887d659c9cbd
+run_name: loao_Recon_Ping_Sweep
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776859005045
+status: 3
+tags: []
+user_id: root

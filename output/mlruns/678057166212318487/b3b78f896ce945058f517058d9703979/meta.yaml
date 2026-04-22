@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/b3b78f896ce945058f517058d9703979/artifacts
+end_time: 1776858992855
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: b3b78f896ce945058f517058d9703979
+run_name: loao_Recon_OS_Scan
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776858992842
+status: 3
+tags: []
+user_id: root

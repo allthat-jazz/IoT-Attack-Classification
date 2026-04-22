@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/63dba520e7894179a96653c86d2f8aa9/artifacts
+end_time: 1776858930650
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: 63dba520e7894179a96653c86d2f8aa9
+run_name: loao_MITM_ARP_Spoofing
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776858930636
+status: 3
+tags: []
+user_id: root

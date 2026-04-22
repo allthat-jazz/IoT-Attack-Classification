@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/f005521a4a434129bd3b2a4f8f9f8673/artifacts
+end_time: 1776858902642
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: f005521a4a434129bd3b2a4f8f9f8673
+run_name: loao_DoS_TCP_Flood
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776858902629
+status: 3
+tags: []
+user_id: root

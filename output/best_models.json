@@ -1,0 +1,9 @@
+{
+  "binary": "xgb",
+  "multiclass": "xgb",
+  "best_sampling_binary": {
+    "xgb": "baseline",
+    "cat": "baseline",
+    "rf": "baseline"
+  }
+}

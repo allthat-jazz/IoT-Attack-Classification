@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/ab8cdf9473c24e468fecad12ca384bfd/artifacts
+end_time: 1776858956256
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: ab8cdf9473c24e468fecad12ca384bfd
+run_name: loao_MQTT_DoS_Connect_Flood
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776858956243
+status: 3
+tags: []
+user_id: root

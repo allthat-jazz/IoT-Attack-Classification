@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/e33f9c4df9114739a10a2119b8e2be22/artifacts
+end_time: 1776859029919
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: e33f9c4df9114739a10a2119b8e2be22
+run_name: loao_Recon_Vulnerability_Scan
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776859029904
+status: 3
+tags: []
+user_id: root

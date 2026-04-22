@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/41d864c9f3e84e2eb32cb354fde76153/artifacts
+end_time: 1776858888158
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: 41d864c9f3e84e2eb32cb354fde76153
+run_name: loao_DoS_ICMP_Flood
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776858888145
+status: 3
+tags: []
+user_id: root

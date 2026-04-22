@@ -1,0 +1,21 @@
+                          precision    recall  f1-score   support
+
+          Benign Traffic       0.46      0.41      0.43      6524
+         DDoS ICMP Flood       0.00      0.12      0.01       510
+          DDoS UDP Flood       0.05      0.03      0.03       515
+          DoS ICMP Flood       0.01      0.04      0.02       421
+           DoS TCP Flood       1.00      0.90      0.95    421384
+           DoS UDP Flood       0.00      0.19      0.00       623
+       MITM ARP Spoofing       0.00      0.07      0.00       211
+ MQTT DDoS Publish Flood       0.92      0.78      0.84     82783
+  MQTT DoS Connect Flood       0.94      0.60      0.74     47606
+  MQTT DoS Publish Flood       0.22      0.58      0.32       191
+          MQTT Malformed       0.02      0.76      0.04       449
+           Recon OS Scan       0.17      0.84      0.28     17063
+        Recon Ping Sweep       0.00      0.07      0.00        14
+         Recon Port Scan       0.01      0.00      0.00     97105
+Recon Vulnerability Scan       0.00      0.00      0.00      1664
+
+                accuracy                           0.72    677063
+               macro avg       0.25      0.36      0.24    677063
+            weighted avg       0.81      0.72      0.76    677063

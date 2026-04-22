@@ -1,0 +1,138 @@
+{
+  "best_binary_model": "xgb",
+  "best_multiclass_model": "xgb",
+  "loao_mean_detection_rate": 0.5311298244590457,
+  "loao_by_group": {
+    "mean": {
+      "DDoS": 0.25273177232057875,
+      "DoS": 0.1819072248542708,
+      "MITM": 0.27014218009478674,
+      "MQTT": 0.6782082568091552,
+      "Recon": 0.8504142789728153
+    },
+    "std": {
+      "DDoS": 0.0142,
+      "DoS": 0.0597,
+      "MITM": NaN,
+      "MQTT": 0.2772,
+      "Recon": 0.2814
+    },
+    "count": {
+      "DDoS": 2,
+      "DoS": 3,
+      "MITM": 1,
+      "MQTT": 4,
+      "Recon": 4
+    }
+  },
+  "optimal_binary_threshold": 0.5774224996566772,
+  "inference_ms_per_sample": {
+    "binary_xgb": 0.003694319725036621,
+    "mc_rf": 0.013662934303283691,
+    "binary_rf": 0.018909478187561037,
+    "mc_xgb": 0.07519865036010742
+  },
+  "top_confused_pairs": [
+    {
+      "true": "MITM ARP Spoofing",
+      "predicted": "DDoS ICMP Flood",
+      "share": 0.27014218009478674
+    },
+    {
+      "true": "Recon Ping Sweep",
+      "predicted": "DDoS ICMP Flood",
+      "share": 0.14285714285714285
+    },
+    {
+      "true": "Recon Ping Sweep",
+      "predicted": "DDoS UDP Flood",
+      "share": 0.14285714285714285
+    },
+    {
+      "true": "Recon Ping Sweep",
+      "predicted": "DoS ICMP Flood",
+      "share": 0.14285714285714285
+    },
+    {
+      "true": "Recon Ping Sweep",
+      "predicted": "Recon OS Scan",
+      "share": 0.14285714285714285
+    },
+    {
+      "true": "DDoS UDP Flood",
+      "predicted": "DDoS ICMP Flood",
+      "share": 0.13398058252427184
+    },
+    {
+      "true": "DoS ICMP Flood",
+      "predicted": "DDoS UDP Flood",
+      "share": 0.12589073634204276
+    },
+    {
+      "true": "DDoS ICMP Flood",
+      "predicted": "DDoS UDP Flood",
+      "share": 0.12156862745098039
+    },
+    {
+      "true": "DoS ICMP Flood",
+      "predicted": "DDoS ICMP Flood",
+      "share": 0.1163895486935867
+    },
+    {
+      "true": "MITM ARP Spoofing",
+      "predicted": "DDoS UDP Flood",
+      "share": 0.10900473933649289
+    },
+    {
+      "true": "DDoS UDP Flood",
+      "predicted": "DoS ICMP Flood",
+      "share": 0.1087378640776699
+    },
+    {
+      "true": "DDoS ICMP Flood",
+      "predicted": "MITM ARP Spoofing",
+      "share": 0.0803921568627451
+    },
+    {
+      "true": "Recon Ping Sweep",
+      "predicted": "DoS UDP Flood",
+      "share": 0.07142857142857142
+    },
+    {
+      "true": "Recon Ping Sweep",
+      "predicted": "Recon Port Scan",
+      "share": 0.07142857142857142
+    },
+    {
+      "true": "DDoS ICMP Flood",
+      "predicted": "DoS ICMP Flood",
+      "share": 0.06862745098039216
+    }
+  ],
+  "feature_importance_correlation": {
+    "xgb_binary": {
+      "xgb_binary": 1.0,
+      "xgb_mc": 0.4796055796055796,
+      "rf_binary": 0.572053872053872,
+      "rf_mc": 0.5467532467532468
+    },
+    "xgb_mc": {
+      "xgb_binary": 0.4796055796055796,
+      "xgb_mc": 1.0,
+      "rf_binary": 0.3924963924963925,
+      "rf_mc": 0.5086580086580087
+    },
+    "rf_binary": {
+      "xgb_binary": 0.572053872053872,
+      "xgb_mc": 0.3924963924963925,
+      "rf_binary": 1.0,
+      "rf_mc": 0.6324194324194324
+    },
+    "rf_mc": {
+      "xgb_binary": 0.5467532467532468,
+      "xgb_mc": 0.5086580086580087,
+      "rf_binary": 0.6324194324194324,
+      "rf_mc": 1.0
+    }
+  }
+}

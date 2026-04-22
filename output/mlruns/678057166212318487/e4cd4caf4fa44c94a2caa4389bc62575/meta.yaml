@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/e4cd4caf4fa44c94a2caa4389bc62575/artifacts
+end_time: 1776858980595
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: e4cd4caf4fa44c94a2caa4389bc62575
+run_name: loao_MQTT_Malformed
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776858980582
+status: 3
+tags: []
+user_id: root

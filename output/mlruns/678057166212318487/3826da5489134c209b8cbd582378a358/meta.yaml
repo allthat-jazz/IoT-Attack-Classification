@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Maxim/Desktop/CIC-BCCC-NRC-IoMT-2024/output/mlruns/678057166212318487/3826da5489134c209b8cbd582378a358/artifacts
+end_time: 1776858876073
+entry_point_name: ''
+experiment_id: '678057166212318487'
+lifecycle_stage: active
+run_id: 3826da5489134c209b8cbd582378a358
+run_name: loao_DDoS_UDP_Flood
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776858876058
+status: 3
+tags: []
+user_id: root
